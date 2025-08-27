@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Usman Ghani | Virtual Assistant Portfolio</title>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #1a1a2e 10%, #16213e 90%);
+      font-family: 'Poppins', sans-serif;
+      color: #f0ead8;
+      line-height: 1.6;
+      user-select: none;
+    }
+    header {
+      max-width: 900px;
+      margin: 2rem auto 2rem;
+      padding: 0 1rem;
+      user-select: text;
+      text-align: center;
+    }
+    .header-left h1 {
+      font-size: 3.8rem;
+      font-weight: 900;
+      color: #d4af37;
+      letter-spacing: 7px;
+      text-transform: uppercase;
+      margin: 0;
+      text-shadow: 0 0 12px #d4af37cc;
+    }
+    .header-left h2 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      font-style: italic;
+      color: #f3d88b;
+      letter-spacing: 4px;
+      margin: 0.3rem 0 1.8rem 0;
+      text-shadow: 0 0 7px #d4af37bb;
+    }
+    .header-contact {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #d4af37;
+      text-shadow: 0 0 8px #d4af37aa;
+      user-select: none;
+      flex-wrap: wrap;
+    }
+    .header-contact a,
+    .header-contact span {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: #d4af37;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    .header-contact a:hover {
+      color: #f3d88b;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .header-contact i {
+      font-size: 1.3rem;
+      color: #d4af37;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto 4rem;
+      background: #212240dd;
+      border-radius: 20px;
+      padding: 3rem 3rem 4rem;
+      box-shadow:
+        0 0 30px #d4af37cc,
+        inset 0 0 15px #d4af3733;
+      text-align: center;
+    }
+    section {
+      margin-bottom: 3rem;
+      user-select: text;
+    }
+    section h3 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: #f3d88b;
+      border-left: 6px solid #d4af37;
+      padding-left: 1.1rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      text-shadow: 0 0 8px #d4af37bb;
+      text-align: left;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #about-section p {
+      font-size: 1.22rem;
+      color: #eee9cf;
+      max-width: 850px;
+      text-align: justify;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+      user-select: text;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      color: #eee9cf;
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+      user-select: text;
+    }
+    ul li {
+      margin-bottom: 1.3rem;
+      position: relative;
+      padding-left: 38px;
+      font-weight: 500;
+    }
+    ul li::before {
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      content: "\f058"; /* fa-check */
+      position: absolute;
+      left: 0;
+      top: 3px;
+      color: #d4af37;
+      font-size: 1.3rem;
+    }
+    .links-wrap {
+      display: flex;
+      justify-content: center;
+      gap: 3.5rem;
+      flex-wrap: wrap;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    /* Styles for the two special boxes with color and icons */
+    .link-box {
+      background: linear-gradient(135deg, #d4af37, #f3d88b);
+      color: #1a1a2e;
+      border-radius: 16px;
+      padding: 2.5rem 3rem;
+      width: 320px;
+      box-shadow: 0 0 30px #d4af37cc;
+      transition: background 0.4s ease, box-shadow 0.4s ease;
+      user-select: none;
+      text-align: center;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .link-box:hover {
+      background: linear-gradient(135deg, #f3d88b, #d4af37);
+      box-shadow: 0 0 50px #f3d88bcc;
+      color: #1a1a2e;
+    }
+    .link-box a {
+      color: inherit;
+      font-weight: 700;
+      font-size: 1.4rem;
+      text-decoration: none;
+      user-select: none;
+    }
+    .link-box a:hover {
+      text-decoration: underline;
+    }
+    .link-box i {
+      font-size: 3.5rem;
+      color: #1a1a2e;
+      /* Keep icon visible on hover, no changes */
+      transition: color 0.4s ease;
+    }
+    .link-box:hover i {
+      color: #1a1a2e;
+    }
+    .cta {
+      background: #000000cc;
+      color: #f3d88b;
+      border-radius: 30px;
+      padding: 3.5rem 3rem;
+      box-shadow: 0 10px 30px #d4af37cc;
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 0.04em;
+      text-align: center;
+      user-select: none;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .cta p {
+      margin-bottom: 2.5rem;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .cta-links {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+    }
+    .cta-link {
+      background: #d4af37;
+      color: #1a1a2e;
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2.7rem;
+      box-shadow: 0 0 25px #d4af37cc;
+      transition: background-color 0.3s ease;
+      user-select: none;
+      text-decoration: none;
+    }
+    .cta-link:hover {
+      background: #f3d88b;
+      color: #1a1a2e;
+      box-shadow: 0 0 50px #f3d88bff;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+      }
+      .header-contact {
+        gap: 2rem;
+        font-size: 1.1rem;
+      }
+      .header-left h1 {
+        font-size: 2.8rem;
+      }
+      .header-left h2 {
+        font-size: 1.2rem;
+      }
+      section h3 {
+        font-size: 1.6rem;
+        padding-left: 0.6rem;
+        max-width: none;
+      }
+      #about-section p,
+      ul {
+        max-width: 100%;
+      }
+      .link-box {
+        width: 100%;
+      }
+      .cta {
+        font-size: 1.4rem;
+        padding: 2rem 1.5rem;
+        max-width: 90%;
+      }
+      .cta-links {
+        gap: 2.5rem;
+      }
+      .cta-link {
+        width: 60px;
+        height: 60px;
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1>Muhammad Usman Ghani</h1>
+      <h2>Virtual Assistant | Behind-the-Scenes Support</h2>
+    </div>
+    <div class="header-contact">
+      <span aria-label="Location"><i class="fa-solid fa-location-dot"></i> Pakistan</span>
+      <a href="mailto:usmanp025@gmail.com" aria-label="Send Email">
+        <i class="fa-solid fa-envelope"></i> usmanp025@gmail.com
+      </a>
+      <a href="tel:+923019587969" aria-label="Call Phone Number">
+        <i class="fa-solid fa-phone"></i> +92 301 9587969
+      </a>
+      <a href="https://www.linkedin.com/in/muhammad-usman-ghani-a3a42622a" target="_blank" rel="noopener" aria-label="LinkedIn Profile">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </header>
+  <main role="main" aria-label="Muhammad Usman Ghani Virtual Assistant Portfolio">
+    <section id="about-section" aria-labelledby="about-title">
+      <h3 id="about-title">About Me</h3>
+      <p>My name is Muhammad Usman Ghani. I have over 3 years experience as a Virtual Assistant at an international agency. I helped the agency and their clients like business owners, coaches, and entrepreneurs to manage behind-the-scenes tasks so they can focus on growth, strategy, and the bigger picture. I bring reliability, attention to detail, and a human touch to every project.</p>
+    </section>
+    <section aria-labelledby="services-title">
+      <h3 id="services-title">Services I Offer</h3>
+      <ul>
+        <li>Social Media Account Handling (engagement, posting, inbox, DMs)</li>
+        <li>Email & Inbox Management</li>
+        <li>Admin Support (scheduling, reminders, Word, PDFs, Drive, etc.)</li>
+        <li>Canva Design Creation (posts, stories, offers, promotions)</li>
+        <li>Script Writing for Cold & Warm Leads</li>
+        <li>SEO Captions Writing (posts & blogs)</li>
+        <li>Support with Ongoing Projects</li>
+      </ul>
+    </section>
+    <section aria-labelledby="work-samples-title">
+      <h3 id="work-samples-title">Work Samples</h3>
+      <div class="links-wrap">
+        <div class="link-box" role="link" tabindex="0" aria-label="Designs and portfolio">
+          <i class="fa-solid fa-palette"></i>
+          <a href="https://drive.google.com/drive/folders/1GLAysVd_mb0nbvdUoCAa1JkYcGVglq-O" target="_blank" rel="noopener noreferrer">Designs and portfolio</a>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="testimonials-title">
+      <h3 id="testimonials-title">What Clients Say</h3>
+      <div class="links-wrap">
+        <div class="link-box" role="link" tabindex="0" aria-label="Clients Saying & Feedback">
+          <i class="fa-solid fa-comments"></i>
+          <a href="https://drive.google.com/drive/folders/1Qc6PdLUWVWPVtPwc_Q6XQ-u4oe871uBl" target="_blank" rel="noopener noreferrer">Clients Saying & Feedback</a>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="lets-work-together-title">
+      <h3 id="lets-work-together-title">Lets work together</h3>
+    </section>
+    <section class="cta" aria-label="Contact Call to Action">
+      <p>Connect with me on LinkedIn, WhatsApp, or Email. Let me know what tasks you want to take off your plate, and we can have a chat.</p>
+      <div class="cta-links">
+        <a class="cta-link" href="https://www.linkedin.com/in/muhammad-usman-ghani-a3a42622a" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a class="cta-link" href="https://wa.me/+923019587969" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a class="cta-link" href="mailto:usmanp025@gmail.com" aria-label="Send Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
